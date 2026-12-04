@@ -8,6 +8,7 @@ packages = [
     "dj-signals-panel",
     "dj-doom-panel",
     "dj-file-browser-panel",
+    "dj-migrations-panel",
 ]
 
 [dashboard]
